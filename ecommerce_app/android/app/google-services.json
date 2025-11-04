@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "315285081537",
+    "project_id": "officestationerybmc",
+    "storage_bucket": "officestationerybmc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:315285081537:android:19d9a1f8f8d58ed5c33340",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAx2X3M7UO3tC48PxiKHdYT9OqUUAFZTpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
